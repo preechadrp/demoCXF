@@ -1,0 +1,2 @@
+-การเรียกใช้ http://localhost:8080/demoCXF/services/hello?wsdl
+-SOAP API on jdk1.8 + apacheCXF 3.5.x + tomcat9
